@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Structured English UI Compiler</title>
+
+<style>
+
+body{
+
+margin:0;
+font-family:Arial;
+background:linear-gradient(to right,#141e30,#243b55);
+color:white;
+}
+
+#topbar{
+
+position:fixed;
+top:0;
+width:100%;
+padding:20px;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(5px);
+text-align:center;
+z-index:1000;
+}
+
+input{
+
+width:320px;
+padding:12px;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+button{
+
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#00adb5;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+#main{
+
+display:flex;
+margin-top:130px;
+}
+
+#history{
+
+width:30%;
+padding:20px;
+border-right:1px solid rgba(255,255,255,0.2);
+min-height:100vh;
+}
+
+#output{
+
+width:70%;
+padding:20px;
+}
+
+.command{
+
+background:rgba(255,255,255,0.1);
+padding:10px;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="topbar">
+
+<h1>Structured English UI Compiler</h1>
+
+<input
+type="text"
+id="inputBox"
+placeholder="Enter command..."
+>
+
+<button onclick="sendInput()">RUN</button>
+
+</div>
+
+<div id="main">
+
+<div id="history">
+
+<h2>Command History</h2>
+
+</div>
+
+<div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
